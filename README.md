@@ -134,3 +134,7 @@ PYTHONPATH="$PWD" python3 tests/gtk_scripts_library_smoke.py
 # With adjacent Context Engine and built Unity Linux checkouts, on a private bus
 PYTHONPATH="$PWD" dbus-run-session -- python3 -B tests/integration_context_unity.py
 ```
+
+## Relationship to other Unity projects
+
+[Unity Context Engine](https://github.com/MukhilDharan5/Unity_Context_Engine) supplies requested observations and clock data. [Unity Linux](https://github.com/MukhilDharan5/Unity_Linux) owns pairing and executes separately authorized device actions; [Unity Android](https://github.com/MukhilDharan5/Unity_Android) provides phone-side features. The Scripts workspace incorporates functionality from [SimpleScheduler](https://github.com/MukhilDharan5/Unity_Scheduler). Manual desktop actions and the demo can be used without the device providers. See the [Unity hub](https://github.com/MukhilDharan5/Unity).
