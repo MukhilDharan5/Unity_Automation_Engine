@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unity-automation-engine"
+version = "0.6.0"
+description = "A visual Libadwaita builder and background engine for Unity cross-device routines"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.11"
+dependencies = ["dbus-next>=0.2.3,<0.3"]
+
+[project.scripts]
+unity-automation = "unity_automation.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["unity_automation*"]
+
+[tool.setuptools.package-data]
+unity_automation = ["style.css", "icons/hicolor/*/apps/*.svg", "scripts/style.css"]
+
+[tool.setuptools.data-files]
+"share/dbus-1/interfaces" = ["data/context-sink1.xml"]
+"share/doc/unity-automation-engine" = ["docs/context-api.md", "docs/scripts.md"]

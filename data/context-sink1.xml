@@ -1,0 +1,14 @@
+<node>
+  <interface name="io.github.MukhilDharan5.UnityAutomationEngine.ContextSink1">
+    <method name="GetRequirements">
+      <arg name="requirements_json" type="s" direction="out"/>
+    </method>
+    <method name="PublishSnapshot">
+      <arg name="snapshot_json" type="s" direction="in"/>
+      <arg name="accepted_revision" type="t" direction="out"/>
+    </method>
+    <signal name="RequirementsChanged">
+      <arg name="revision" type="t"/>
+    </signal>
+  </interface>
+</node>

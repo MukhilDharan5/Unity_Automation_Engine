@@ -1,0 +1,15 @@
+[Unit]
+Description=Unity Automation Engine
+PartOf=graphical-session.target
+After=graphical-session-pre.target
+
+[Service]
+Type=dbus
+BusName=io.github.MukhilDharan5.UnityAutomationEngine.Engine
+ExecStart=%h/.local/bin/unity-automation daemon
+Restart=on-failure
+RestartSec=3
+UMask=0077
+
+[Install]
+WantedBy=graphical-session.target

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Unity Automation Engine
+Comment=Create routines that use desktop context and paired Unity devices
+Exec=unity-automation
+Icon=io.github.MukhilDharan5.UnityAutomationEngine
+Terminal=false
+Categories=Utility;
+Keywords=Unity;Automation;Routines;Modes;Devices;
+StartupNotify=true
